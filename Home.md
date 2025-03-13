@@ -13,3 +13,4 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vicky -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Sibo -- [Simukate](https://editor.p5js.org/siboyang0719/sketches/e-bmM-91r)
 - Vi -- [Network](https://editor.p5js.org/ViDolan/sketches/kXK6vGmiTt)
+- Jennifer -- [black hole particle warp](https://editor.p5js.org/fh2419/sketches/MQbS55Vku)
