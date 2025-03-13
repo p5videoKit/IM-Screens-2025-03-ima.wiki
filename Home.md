@@ -9,5 +9,5 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Link -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Hazel -- [Title of homework](https://editor.p5js.org/HazelHe/sketches/C24xeJea-)
+- Hazel -- [ims01-hazel](https://editor.p5js.org/HazelHe/sketches/nIwRutL5L)
 - Vicky -- [Title of homework](Link to your homework sketch named ims01-nickname)
