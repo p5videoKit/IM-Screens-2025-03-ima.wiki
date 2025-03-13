@@ -9,6 +9,6 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Link -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Hazel -- [ims01-hazel](https://editor.p5js.org/HazelHe/sketches/nIwRutL5L)
+- Hazel -- [Intimacy Loss](https://editor.p5js.org/HazelHe/sketches/d7Z4oF3ug)
 - Vicky -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Sibo -- [Simukate](https://editor.p5js.org/siboyang0719/sketches/e-bmM-91r)
