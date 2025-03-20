@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 **Week 01 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Link -- [Title of homework](Link to your homework sketch named ims01-nickname)
+- Link -- [Equilibrium](https://editor.p5js.org/zw3860/full/N345-MzR0)
 - Hazel -- [Intimacy Loss](https://editor.p5js.org/HazelHe/sketches/d7Z4oF3ug)
 - Vicky -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Sibo -- [Simukate](https://editor.p5js.org/siboyang0719/sketches/e-bmM-91r)
