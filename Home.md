@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Link -- [Equilibrium](https://editor.p5js.org/zw3860/full/N345-MzR0)
 - Hazel -- [Intimacy Loss](https://editor.p5js.org/HazelHe/sketches/d7Z4oF3ug)
-- Vicky -- [Title of homework](Link to your homework sketch named ims01-nickname)
+- Vicky -- [Frill blanket][(https://editor.p5js.org/vvki/sketches/b9B4yoVwj)]
 - Sibo -- [Simukate](https://editor.p5js.org/siboyang0719/sketches/e-bmM-91r)
 - Vi -- [Network](https://editor.p5js.org/ViDolan/sketches/kXK6vGmiTt)
 - Jennifer -- [black hole particle warp](https://editor.p5js.org/fh2419/sketches/MQbS55Vku)
