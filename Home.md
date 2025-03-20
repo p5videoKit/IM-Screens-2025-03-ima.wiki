@@ -6,16 +6,16 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 
 **Week 02 Homework Links**
 
-- Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Link -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Hazel -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Vicky -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Sibo -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Vi -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Jennifer -- [Title of homework](Link to your homework sketch named ims02-nickname)
-- Luka - [Title of homework](Link to your homework sketch named ims02-nickname)
-- Vlera - [Title of homework](Link to your homework sketch named ims02-nickname)
-- Leo - [Title of homework](Link to your homework sketch named ims02-nickname)
+- Your NickName -- [Title of homework](Link to sketch ims02-nickname)
+- Link -- [Title of homework](Link to sketch ims02-nickname)
+- Hazel -- [Title of homework](Link to sketch ims02-nickname)
+- Vicky -- [Title of homework](Link to sketch ims02-nickname)
+- Sibo -- [Title of homework](Link to sketch ims02-nickname)
+- Vi -- [Title of homework](Link to sketch ims02-nickname)
+- Jennifer -- [Title of homework](Link to sketch ims02-nickname)
+- Luka - [Title of homework](Link to sketch ims02-nickname)
+- Vlera - [Title of homework](Link to sketch ims02-nickname)
+- Leo - [Title of homework](Link to sketch ims02-nickname)
 
 ## Week 01 Homework
 
