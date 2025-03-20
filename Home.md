@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Hazel -- [Title of homework](Link to sketch ims02-nickname)
 - Vicky -- [Title of homework](Link to sketch ims02-nickname)
 - Sibo -- [Title of homework](Link to sketch ims02-nickname)
-- Vi -- [Title of homework](Link to sketch ims02-nickname)
+- Vi -- [Lolli](https://editor.p5js.org/ViDolan/sketches/ugJpz97jW)
 - Jennifer -- [Title of homework](Link to sketch ims02-nickname)
 - Luka - [Title of homework](Link to sketch ims02-nickname)
 - Vlera - [Title of homework](Link to sketch ims02-nickname)
