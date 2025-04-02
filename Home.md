@@ -12,7 +12,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vicky -- [Title of homework](Link to sketch ims02-nickname)
 - Sibo -- [Title of homework](Link to sketch ims02-nickname)
 - Vi -- [Lolli](https://editor.p5js.org/ViDolan/sketches/ugJpz97jW)
-- Jennifer -- [Title of homework](Link to sketch ims02-nickname)
+- Jennifer -- [Disney Magic]([Link to sketch ims02-nickname](https://editor.p5js.org/fh2419/full/66na02BEc))
 - Luka - [Title of homework](Link to sketch ims02-nickname)
 - Vlera - [Title of homework](Link to sketch ims02-nickname)
 - Leo - [CONFETTI](https://editor.p5js.org/ImPrankster/sketches/OBkdVH_tD)
