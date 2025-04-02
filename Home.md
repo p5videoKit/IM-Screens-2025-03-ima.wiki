@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 **Week 02 Homework Links**
 
 - Your NickName -- [Title of homework](Link to sketch ims02-nickname)
-- Link -- [Title of homework](Link to sketch ims02-nickname)
+- Link -- [Ripple](https://editor.p5js.org/zw3860/full/LlbdkVFua)
 - Hazel -- [Title of homework](Link to sketch ims02-nickname)
 - Vicky -- [Title of homework](Link to sketch ims02-nickname)
 - Sibo -- [Title of homework](Link to sketch ims02-nickname)
