@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Your NickName -- [Title of homework](Link to sketch ims02-nickname)
 - Link -- [Ripple](https://editor.p5js.org/zw3860/full/LlbdkVFua)
 - Hazel -- [Title of homework](Link to sketch ims02-nickname)
-- Vicky -- [Title of homework](Link to sketch ims02-nickname)
+- Vicky -- [Particle Affection](https://editor.p5js.org/vvki/sketches/ytiOCyfOc)
 - Sibo -- [Title of homework](Link to sketch ims02-nickname)
 - Vi -- [Lolli](https://editor.p5js.org/ViDolan/sketches/ugJpz97jW)
 - Jennifer -- [Disney Magic](https://editor.p5js.org/fh2419/full/66na02BEc)
