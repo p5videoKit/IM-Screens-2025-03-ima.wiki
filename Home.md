@@ -1,5 +1,20 @@
 Welcome to the IM-Screens-2025-03-ima wiki!
 
+## Week 03 Homework
+
+- [details](https://github.com/p5videoKit/IM-Screens-2025-03-ima/blob/main/weeks/03_time.md#homework-week03)
+
+- Your NickName -- [Title of homework](Link to sketch ims03-nickname)
+- Link -- [Title of homework](Link to sketch ims03-nickname)
+- Hazel -- [Title of homework](Link to sketch ims03-nickname)
+- Vicky -- [Title of homework](Link to sketch ims03-nickname)
+- Sibo -- [Title of homework](Link to sketch ims03-nickname)
+- Vi -- [Title of homework](Link to sketch ims03-nickname)
+- Jennifer -- [Title of homework](Link to sketch ims03-nickname)
+- Luka - [Title of homework](Link to sketch ims03-nickname)
+- Vlera - [Title of homework](Link to sketch ims03-nickname)
+- Leo - [Title of homework](Link to sketch ims03-nickname)
+
 ## Week 02 Homework
 
 - [details](https://github.com/p5videoKit/IM-Screens-2025-03-ima/blob/main/weeks/02_code.md#homework-week02)
