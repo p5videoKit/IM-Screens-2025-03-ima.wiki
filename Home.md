@@ -47,7 +47,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vi -- [Network](https://editor.p5js.org/ViDolan/sketches/kXK6vGmiTt)
 - Jennifer -- [black hole particle warp](https://editor.p5js.org/fh2419/sketches/MQbS55Vku)
 - Luka -[Floating and Changing](https://editor.p5js.org/Lukaluo/sketches/EFRgKsoxc)
-- Vlera - [Title of homework](Link to sketch ims01-nickname)
+- Vlera - [Geometric Character](https://editor.p5js.org/vlera/sketches/GVQYuR8T4)
 - Leo - [Rainbow Catapiller](https://editor.p5js.org/ImPrankster/sketches/Aw1U2NtB1)
 
 ## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
