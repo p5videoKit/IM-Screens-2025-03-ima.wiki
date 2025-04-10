@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Your NickName -- [Title of homework](Link to sketch ims03-nickname)
 - Link -- [Ripple2](https://editor.p5js.org/zw3860/full/LlbdkVFua)
 - Hazel -- [Circle Pattern Generator](https://editor.p5js.org/HazelHe/full/S33ar-cWo)
-- Vicky -- [STAR](https://vvki21.github.io/ims2025-Vicky/ims-03-Vicky/?star=hotpink)
+- Vicky -- [STAR](https://editor.p5js.org/vvki/sketches/Iw-NqBr__)
 - Sibo -- [Title of homework](Link to sketch ims03-nickname)
 - Vi -- [Title of homework](Link to sketch ims03-nickname)
 - Jennifer -- [Stars](https://editor.p5js.org/fh2419/sketches/66na02BEc)
