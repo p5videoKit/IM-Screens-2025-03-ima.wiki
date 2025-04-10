@@ -27,7 +27,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Link -- [Ripple](https://editor.p5js.org/zw3860/full/LlbdkVFua)
 - Hazel -- [Dizzy Dizzy](https://editor.p5js.org/HazelHe/full/HBvKub1LN)
 - Vicky -- [Particle Affection](https://editor.p5js.org/vvki/sketches/ytiOCyfOc)
-- Sibo -- [Title of homework](Link to sketch ims02-nickname)
+- Sibo -- [circle](https://editor.p5js.org/siboyang0719/sketches/6cbFxYdiI)
 - Vi -- [Lolli](https://editor.p5js.org/ViDolan/sketches/ugJpz97jW)
 - Jennifer -- [Disney Magic](https://editor.p5js.org/fh2419/full/66na02BEc)
 - Luka -- [Galaxy](https://editor.p5js.org/Lukaluo/full/gdRoE1HuI)
