@@ -15,7 +15,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Jennifer -- [Title of homework](Link to sketch ims03-nickname)
 - Luka - [Title of homework](Link to sketch ims03-nickname)
 - Vlera - [Title of homework](Link to sketch ims03-nickname)
-- Leo - [Title of homework](Link to sketch ims03-nickname)
+- Leo - [CONFETTI](https://imprankster.github.io/ims-2025-leo/week3/)
 
 ## Week 02 Homework
 
