@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 
 - Your NickName -- [Title of homework](Link to sketch ims03-nickname)
 - Link -- [Ripple2](https://editor.p5js.org/zw3860/full/LlbdkVFua)
-- Hazel -- [Title of homework](Link to sketch ims03-nickname)
+- Hazel -- [Circle Pattern Generator](https://editor.p5js.org/HazelHe/full/S33ar-cWo)
 - Vicky -- [Title of homework](Link to sketch ims03-nickname)
 - Sibo -- [Title of homework](Link to sketch ims03-nickname)
 - Vi -- [Title of homework](Link to sketch ims03-nickname)
