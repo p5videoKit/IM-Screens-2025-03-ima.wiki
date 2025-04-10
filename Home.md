@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Link -- [Ripple2](https://editor.p5js.org/zw3860/full/LlbdkVFua)
 - Hazel -- [Circle Pattern Generator](https://editor.p5js.org/HazelHe/full/S33ar-cWo)
 - Vicky -- [STAR](https://editor.p5js.org/vvki/sketches/Iw-NqBr__)
-- Sibo -- [Title of homework](Link to sketch ims03-nickname)
+- Sibo -- [Spiral Bloom](https://editor.p5js.org/siboyang0719/sketches/6cbFxYdiI)
 - Vi -- [Title of homework](Link to sketch ims03-nickname)
 - Jennifer -- [Stars](https://editor.p5js.org/fh2419/sketches/66na02BEc)
 - Luka - [Title of homework](Link to sketch ims03-nickname)
