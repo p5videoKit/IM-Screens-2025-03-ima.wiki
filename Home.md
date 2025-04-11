@@ -4,6 +4,8 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 
 - [details](https://github.com/p5videoKit/IM-Screens-2025-03-ima/blob/main/weeks/04_video.md#homework-week04)
 
+**Week 04 Homework Links**
+
 - Your NickName -- [Title of homework](Link to sketch ims04-nickname)
 - Link -- [Title of homework](Link to sketch ims04-nickname)
 - Hazel -- [Title of homework](Link to sketch ims04-nickname)
