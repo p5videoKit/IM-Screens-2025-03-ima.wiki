@@ -10,8 +10,12 @@ Introduction.
 
 ## Week 2
 
-I presented a previous p5.js work. For the assignment I worked on modifying the sketch "CONFETTI" to be able to run in fullscreen. I also added a function to track mouse movement.
+I presented a previous p5.js work. For the assignment I worked on modifying the sketch "CONFETTI" to be able to run in full-screen. I also added a function to track mouse movement.
 
 ## Week 3
 
-I worked on modifying "CONFETTI" further. I added a ml face trackign feature to replace the mouse movement. I also added a query parameter to control how many confettis are on the screen.
+I worked on modifying "CONFETTI" further. I added a ml face tracking feature to replace the mouse movement. I also added a query parameter to control how many confetti are on the screen.
+
+## Week 4 - Final Project Proposal
+
+I want to create an interface that allows anonymous interaction between strangers through an installation. It could be a digital avatar that can be controlled through video capture, synced with another screen.
