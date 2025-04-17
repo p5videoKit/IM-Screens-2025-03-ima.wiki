@@ -4,7 +4,7 @@ I did the set up for the class for the required tools. I created a class reposit
 
 # Week 2
 
-I found a sketch at open processing that I really liked beacause of the patterns so I decided to use that for the homework. I reviewed the code to understand how it was wkrkign and I also modified it so that it is responisve for any typo of screens and I added a button that when it's pressed it goes full view. I forgot to hide the button when it was on full view so after receving feedback from the professor in class I fixed it and not the sketch works well. 
+I found a sketch on OpenProcessing that I really liked because of the patterns, so I decided to use it for the homework. I reviewed the code to understand how it was working, and I also modified it to be responsive for any type of screen. Additionally, I added a button that makes the sketch go full screen when pressed. Initially, I forgot to hide the button when it was in full screen mode, but after receiving feedback from the professor in class, I fixed that issue. Now the sketch works well."
 
 
 # Week 3
