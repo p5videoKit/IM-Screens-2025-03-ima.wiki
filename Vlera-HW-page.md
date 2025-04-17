@@ -1,10 +1,11 @@
 # Week 1 
 
-I did the set up for the class created a class repository on github in web and I linked it with github desktop. I also created a copy of all my sketches in p5.js in gitbhub in a reposnitiort p5.  
+I did the set up for the class for the required tools. I created a class repository on github in web and I linked it with github desktop. I also created a copy of all my sketches in p5.js in gitbhub and made a new repository called p5-mirror-vlera
 
 # Week 2
 
-I found a sketch at open processing that I really liked beacause of the patterns so I decided to use that for the homework. I reviewed the code to understand how it was wkrkign and I also modified it so that it is responisve for any typo of screens and that it 
+I found a sketch at open processing that I really liked beacause of the patterns so I decided to use that for the homework. I reviewed the code to understand how it was wkrkign and I also modified it so that it is responisve for any typo of screens and I added a button that when it's pressed it goes full view. I forgot to hide the button when it was on full view so after receving feedback from the professor in class I fixed it and not the sketch works well. 
+
 
 # Week 3
 
