@@ -19,3 +19,10 @@ I worked on modifying "CONFETTI" further. I added a ml face tracking feature to 
 ## Week 4 - Final Project Proposal
 
 I want to create an interface that allows anonymous interaction between strangers through an installation. It could be a digital avatar that can be controlled through video capture, synced with another screen.
+
+### Plan
+
+- Use ml5 Body Pose detector to track the movement of the person in front of the camera
+- Use the keypoints to create a figure
+- Communicate with another sketch through WebSocket
+- Display other connected person's figure
