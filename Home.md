@@ -30,7 +30,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Sibo -- [Spiral Bloom](https://editor.p5js.org/siboyang0719/sketches/6cbFxYdiI)
 - Vi -- [Title of homework](Link to sketch ims03-nickname)
 - Jennifer -- [Stars](https://editor.p5js.org/fh2419/sketches/66na02BEc)
-- Luka - [](https://editor.p5js.org/Lukaluo/full/d6q-HwqF6)
+- Luka - [Galaxy2](https://editor.p5js.org/Lukaluo/full/d6q-HwqF6)
 - Vlera - [Sound](https://editor.p5js.org/vlera/sketches/-nVWaG0HAC)
 - Leo - [CONFETTI](https://editor.p5js.org/ImPrankster/sketches/huSrNM4C4)
 
