@@ -14,7 +14,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vi -- [Title of homework](Link to sketch ims04-nickname)
 - Jennifer -- [Title of homework](Link to sketch ims04-nickname)
 - Luka - [Title of homework](Link to sketch ims04-nickname)
-- Vlera - [Title of homework](Link to sketch ims04-nickname)
+- Vlera - [Final Project](https://github.com/vm2291/ims-2025-vlera/tree/main/fp
 - Leo - [Title of homework](Link to sketch ims04-nickname)
 
 ## Week 03 Homework
