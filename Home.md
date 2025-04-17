@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 **Week 04 Homework Links**
 
 - Your NickName -- [Title of homework](Link to sketch ims04-nickname)
-- Link -- [Title of homework](Link to sketch ims04-nickname)
+- Link -- [Today's Doodle 2.0](https://trail-town-4bb.notion.site/Today-s-Doodle-2-0-1d87511643b0809bbf43e06ed01ae55b)
 - Hazel -- [Title of homework](Link to sketch ims04-nickname)
 - Vicky -- [Title of homework](Link to sketch ims04-nickname)
 - Sibo -- [Title of homework](Link to sketch ims04-nickname)
