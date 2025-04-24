@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Sibo -- [Cat O'clock Sketch](https://editor.p5js.org/siboyang0719/sketches/--AS_EQmo)
 - Vi -- [Title of homework](Link to sketch ims05-nickname)
 - Jennifer -- [Title of homework](Link to sketch ims05-nickname)
-- Luka - [Title of homework](Link to sketch ims05-nickname)
+- Luka - [wave](https://editor.p5js.org/Lukaluo/sketches/CHmjZmOmM)
 - Vlera - [Title of homework](Link to sketch ims05-nickname)
 - Leo - [Title of homework](Link to sketch ims05-nickname)
 
