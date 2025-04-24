@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Link -- [Title of homework](Link to sketch ims05-nickname)
 - Hazel -- [Title of homework](Link to sketch ims05-nickname)
 - Vicky -- [Title of homework](Link to sketch ims05-nickname)
-- Sibo -- [Title of homework](Link to sketch ims05-nickname)
+- Sibo -- [Cat O'clock Sketch](https://editor.p5js.org/siboyang0719/sketches/--AS_EQmo)
 - Vi -- [Title of homework](Link to sketch ims05-nickname)
 - Jennifer -- [Title of homework](Link to sketch ims05-nickname)
 - Luka - [Title of homework](Link to sketch ims05-nickname)
