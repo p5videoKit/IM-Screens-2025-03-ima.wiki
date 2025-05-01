@@ -27,15 +27,11 @@ Received feedback from the professor to narrow down and define the idea for the 
 
 # Final Project 
 
-# Reflected Moments
+## Concept - Reflected Moments
 
-## Concept
-**Reflected Moments** 
-This project is meant to turn everyday moments like someone walking by or standing in front of a screen into something beautiful. It takes real-time video of people and reflects it into symmetrical shapes, like a digital kaleidoscope. Even though the person might be doing something small, like waving or just passing by, their motion becomes part of an artwork.
+This project turns ordinary gestures like someone simply waving or passing by into shared, symmetric patterns of light and color, so that everyday movement becomes a fleeting piece of public digital art. It takes real-time video of people and reflects it into symmetrical shapes, like a digital kaleidoscope. 
 
-The idea is to give people a small, quiet surprise in their day. Their presence alone creates the visuals. It is a way to show that even ordinary movements can become something interesting when reflected and repeated like how a kaleidoscope turns simple pieces into patterns. It turns ordinary gestures like someone simply waving or passing by into shared, symmetric patterns of light and color, so that everyday movement becomes a fleeting piece of public digital art.
-
-It invites viewers to see the beauty in the mundane and experience how simple, anonymous interactions can compose a collaborative kaleidoscope.
+The idea is to give people a small, quiet surprise in their day. Their presence alone creates the visuals. It is a way to show that even ordinary movements can become something interesting when reflected and repeated like how a kaleidoscope turns simple pieces into patterns. It invites viewers to see the beauty in the mundane and experience how simple, anonymous interactions can compose a collaborative kaleidoscope.
 
 ## Technologies Used
 - **p5.js** (WEBGL)  
