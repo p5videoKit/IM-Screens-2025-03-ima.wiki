@@ -15,8 +15,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Jennifer -- [Title of homework](Link to sketch ims06-nickname)
 - Luka - [Title of homework](Link to sketch ims06-nickname)
 - Vlera - [Title of homework](Link to sketch ims06-nickname)
-- Leo - [Title of homework](Link to sketch ims06-nickname)
-
+- Leo - [Face Net](https://github.com/ImPrankster/face-net)
 ## Week 05 Homework
 
 - [details](https://github.com/p5videoKit/IM-Screens-2025-03-ima/blob/main/weeks/05_proposal.md#homework-week05)
