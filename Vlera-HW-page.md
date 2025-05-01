@@ -25,7 +25,8 @@ The goal is to make something simple, calm, and eye-catching that gives people a
 
 Received feedback from the professor to narrow down and define the idea for the final project more. Currently working on this and will be updating with any changes. 
 
-# Week 6 - I tried using right-corner and left-corner hand zones to add or remove slices, but the kaleidoscope’s mirrored distortion made the tracking unreliable. Now I’m working on a different hand-raise gesture that should trigger those controls more consistently.
+# Week 6
+I tried using right-corner and left-corner hand zones to add or remove slices, but the kaleidoscope’s mirrored distortion made the tracking unreliable. Now I’m working on a different hand-raise gesture that should trigger those controls more consistently.
 
 # Final Project - Reflected Moments
 
