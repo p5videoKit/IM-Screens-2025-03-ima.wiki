@@ -24,3 +24,39 @@ The goal is to make something simple, calm, and eye-catching that gives people a
 # Week 5
 
 Received feedback from the professor to narrow down and define the idea for the final project more. Currently working on this and will be updating with any changes. 
+
+# Final Project 
+
+# Reflected Moments
+
+## Concept
+**Reflected Moments** 
+This project is meant to turn everyday moments like someone walking by or standing in front of a screen into something beautiful. It takes real-time video of people and reflects it into symmetrical shapes, like a digital kaleidoscope. Even though the person might be doing something small, like waving or just passing by, their motion becomes part of an artwork.
+
+The idea is to give people a small, quiet surprise in their day. Their presence alone creates the visuals. It is a way to show that even ordinary movements can become something interesting when reflected and repeated like how a kaleidoscope turns simple pieces into patterns. It turns ordinary gestures like someone simply waving or passing by into shared, symmetric patterns of light and color, so that everyday movement becomes a fleeting piece of public digital art.
+
+It invites viewers to see the beauty in the mundane and experience how simple, anonymous interactions can compose a collaborative kaleidoscope.
+
+## Technologies Used
+- **p5.js** (WEBGL)  
+- **ml5.js** (PoseNet)  
+- **HTML / CSS / JavaScript**
+
+## Key Features & Functions
+- **Live Video Texture**  
+  The hidden webcam feed is mapped onto triangular wedges emanating from the center.
+
+- **Dynamic Slice Count**  
+  Starts at 8 wedges; raising your right hand above your nose randomizes it between 6–10.
+
+- **Hand-Raise Gesture**  
+  PoseNet watches your right wrist and nose (confidence > 0.3) to trigger updates only on a clear gesture.
+
+- **Pastel Color Blending**  
+  Background and tint values ease 20% toward new RGB targets in the 180–240 range for soft transitions.
+
+- **Responsive Design**  
+  Kaleidoscope radius scales to 60% of the smaller window dimension; the canvas resizes on window changes.
+
+- **Fullscreen Toggle**  
+  A simple button enters fullscreen mode and hides itself until you exit.
