@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Your NickName -- [Title of homework](Link to sketch ims06-nickname)
 - Link -- [Title of homework](Link to sketch ims06-nickname)
 - Hazel -- [Title of homework](Link to sketch ims06-nickname)
-- Vicky -- [Title of homework](Link to sketch ims06-nickname)
+- Vicky -- [body blocks](https://editor.p5js.org/vvki/sketches/C2IiluhH_)
 - Sibo -- [Title of homework](Link to sketch ims06-nickname)
 - Vi -- [Disney Magic](https://jhfyj.github.io/Disney-Magic/desktop/index.html)
 - Jennifer -- [Title of homework](Link to sketch ims06-nickname)
