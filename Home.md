@@ -12,7 +12,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vicky -- [body blocks](https://editor.p5js.org/vvki/sketches/C2IiluhH_)
 - Sibo -- [Title of homework](Link to sketch ims06-nickname)
 - Vi + Jennifer-- [Disney Magic](https://jhfyj.github.io/Disney-Magic/desktop/index.html)
-- Luka - [Title of homework](Link to sketch ims06-nickname)
+- Luka - [Drag](https://editor.p5js.org/Lukaluo/sketches/CHmjZmOmM)
 - Vlera - [Reflected Moments](https://editor.p5js.org/vlera/sketches/VxSQfmUl1)
 - Leo - [Face Net](https://github.com/ImPrankster/face-net)
 ## Week 05 Homework
