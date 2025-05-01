@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Hazel -- [Title of homework](Link to sketch ims06-nickname)
 - Vicky -- [Title of homework](Link to sketch ims06-nickname)
 - Sibo -- [Title of homework](Link to sketch ims06-nickname)
-- Vi -- [Title of homework](Link to sketch ims06-nickname)
+- Vi -- [Disney Magic](https://jhfyj.github.io/Disney-Magic/desktop/index.html)
 - Jennifer -- [Title of homework](Link to sketch ims06-nickname)
 - Luka - [Title of homework](Link to sketch ims06-nickname)
 - Vlera - [Title of homework](Link to sketch ims06-nickname)
