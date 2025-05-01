@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 **Week 06 Homework Links**
 
 - Your NickName -- [Title of homework](Link to sketch ims06-nickname)
-- Link -- [Title of homework](Link to sketch ims06-nickname)
+- Link -- [Today's Doodle](https://github.com/Link-wzz/Today-s-Doodle/tree/BigScreenVersion)
 - Hazel -- [Title of homework](Link to sketch ims06-nickname)
 - Vicky -- [body blocks](https://editor.p5js.org/vvki/sketches/C2IiluhH_)
 - Sibo -- [Title of homework](Link to sketch ims06-nickname)
