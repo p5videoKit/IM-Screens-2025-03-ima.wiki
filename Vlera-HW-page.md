@@ -43,10 +43,10 @@ The idea is to give people a small, quiet surprise in their day. Their presence 
   The hidden webcam feed is mapped onto triangular wedges emanating from the center.
 
 - **Dynamic Slice Count**  
-  Starts at 8 wedges; raising your right hand above your nose randomizes it between 6–10.
+Starts at 8 wedges and when the right hand rises above the nose, the number of wedges changes randomly between 6 and 10
 
 - **Hand-Raise Gesture**  
-  PoseNet watches your right wrist and nose (confidence > 0.3) to trigger updates only on a clear gesture.
+  PoseNet watches the user's right wrist and nose (confidence > 0.3) to trigger updates only on a clear gesture.
 
 - **Pastel Color Blending**  
   Background and tint values ease 20% toward new RGB targets in the 180–240 range for soft transitions.
