@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Link -- [Today's Doodle](https://github.com/Link-wzz/Today-s-Doodle/tree/BigScreenVersion)
 - Hazel -- [Title of homework](Link to sketch ims06-nickname)
 - Vicky -- [body blocks](https://editor.p5js.org/vvki/sketches/C2IiluhH_)
-- Sibo -- [Title of homework](Link to sketch ims06-nickname)
+- Sibo -- [Cat O'clock](https://editor.p5js.org/siboyang0719/sketches/4eCQdAsa0)
 - Vi + Jennifer-- [Disney Magic](https://jhfyj.github.io/Disney-Magic/desktop/index.html)
 - Luka - [Drag](https://editor.p5js.org/Lukaluo/sketches/CHmjZmOmM)
 - Vlera - [Reflected Moments](https://editor.p5js.org/vlera/sketches/VxSQfmUl1)
