@@ -54,5 +54,8 @@ Starts at 8 wedges and when the right hand rises above the nose, the number of w
 - **Responsive Design**  
   Kaleidoscope radius scales to 60% of the smaller window dimension; the canvas resizes on window changes.
 
+- **Instruction Overlay**  
+  A semi-transparent on-screen prompt (“Raise your RIGHT hand above your nose…”) guides viewers on how to interact.
+
 - **Fullscreen Toggle**  
   A simple button enters fullscreen mode and hides itself when in fullscreen mode.
