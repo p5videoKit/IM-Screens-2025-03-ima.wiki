@@ -43,7 +43,7 @@ The idea is to give people a small, quiet surprise in their day. Their presence 
 
 ## Key Features & Functions
 - **Live Video Texture**  
-  The hidden webcam feed is mapped onto triangular wedges emanating from the center.
+  A webcam feed is mapped onto triangular wedges emanating from the center.
 
 - **Dynamic Slice Count**  
 Starts at 8 wedges and when the right hand rises above the nose, the number of wedges changes randomly between 6 and 12
