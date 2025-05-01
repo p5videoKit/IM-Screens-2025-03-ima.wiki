@@ -25,9 +25,9 @@ The goal is to make something simple, calm, and eye-catching that gives people a
 
 Received feedback from the professor to narrow down and define the idea for the final project more. Currently working on this and will be updating with any changes. 
 
-# Final Project 
+# Final Project - Reflected Moments
 
-## Concept - Reflected Moments
+## Concept 
 
 This project turns ordinary gestures like someone simply waving or passing by into shared, symmetric patterns of light and color, so that everyday movement becomes a fleeting piece of public digital art. It takes real-time video of people and reflects it into symmetrical shapes, like a digital kaleidoscope. 
 
