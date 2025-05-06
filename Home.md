@@ -46,7 +46,7 @@ Welcome to the IM-Screens-2025-03-ima wiki!
 - Vi -- [Final Project Proposal](https://docs.google.com/document/d/1h08Ysph3CMiKRZUeKuIoKoLXY_yhAB6GkRV5l1DnJP4/edit?usp=sharing)
 - Jennifer -- [Final Project Proposal](https://docs.google.com/document/d/1h08Ysph3CMiKRZUeKuIoKoLXY_yhAB6GkRV5l1DnJP4/edit?usp=sharing)
 - Luka - [Title of homework](Link to sketch ims04-nickname)
-- Vlera - [Final Project](https://github.com/vm2291/ims-2025-vlera/tree/main/fp)
+- Vlera - [Final Project](https://docs.google.com/document/d/1gm98CGl0HUXtaRPzwxZJHW9MB6w_GzY-pSt2SAfEI9I/edit?usp=sharing)
 - Leo - [Final Project](https://editor.p5js.org/ImPrankster/sketches/3KPHPZMyl)
 
 ## Week 03 Homework
